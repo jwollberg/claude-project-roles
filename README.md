@@ -49,3 +49,7 @@ Launch with `MODEL_ROLES_OFF=1` in the environment and every hook does nothing. 
 ## Maintaining it
 
 The maintainer keeps the rule in `~/.claude` (`CLAUDE.md` between the model-roles markers, `agents/`, `hooks/model-roles/`) and generates this repo from there with `python sync.py`. `python sync.py --check` reports drift. The sync drops the dated attributions the maintainer's own notes carry. When `~/.claude/hooks/model-roles/gate.py` exists on a machine, the plugin's hooks stand down there, so the plugin and a local copy never both fire.
+
+## License
+
+MIT. See `LICENSE`.

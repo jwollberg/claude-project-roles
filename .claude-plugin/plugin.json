@@ -4,5 +4,6 @@
   "description": "The session's starting model coordinates and designs; Opus builds in its own session; research and reading go to Sonnet, Haiku and Opus subagents. Agents, a SessionStart reminder of the rule, and the edit gate.",
   "author": {
     "name": "jwollberg"
-  }
+  },
+  "license": "MIT"
 }
