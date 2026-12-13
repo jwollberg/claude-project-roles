@@ -1,0 +1,16 @@
+{
+  "name": "jw-model-roles",
+  "owner": {
+    "name": "jwollberg"
+  },
+  "plugins": [
+    {
+      "name": "model-roles",
+      "source": "./",
+      "description": "The starting model coordinates, Opus builds: delegation agents, rule reminder and edit gate."
+    }
+  ],
+  "metadata": {
+    "description": "Private plugins for Claude Code: model roles (the starting model coordinates, Opus builds)."
+  }
+}

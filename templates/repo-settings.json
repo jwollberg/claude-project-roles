@@ -1,0 +1,9 @@
+{
+  "model": "opus",
+  "effortLevel": "high",
+  "env": { "CLAUDE_CODE_SUBAGENT_MODEL": "opus" },
+  "extraKnownMarketplaces": {
+    "jw-model-roles": { "source": { "source": "github", "repo": "jwollberg/claude-project-roles" } }
+  },
+  "enabledPlugins": { "model-roles@jw-model-roles": true }
+}
